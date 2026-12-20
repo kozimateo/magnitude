@@ -1,3 +1,11 @@
+![Tierload](docs/cover.svg)
+
+<p><b>Run powerful open models on hardware you already own by spreading them across GPU, RAM and SSD.</b></p>
+
+> Tierload is our build of [Magnitude](https://github.com/magnitudedev/magnitude) by Magnitude (magnitudedev), under the Apache License 2.0 (its LICENSE and any NOTICE are kept unchanged). Changed here (December 2026): the name and this header. Everything below is the original project's README, and product names inside the code are unchanged. All credit for the software goes to the original authors.
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/brand/icon-dark.svg">
